@@ -2,6 +2,11 @@ import streamlit as st
 import pandas as pd
 import pickle
 import requests
+from pathlib import Path
+
+# Resolve paths relative to this script
+BASE_DIR = Path(__file__).resolve().parent.parent
+MODELS_DIR = BASE_DIR / "models"
 
 def fetch_poster(movie_id):
     # Corrected the string formatting for movie_id
@@ -23,9 +28,9 @@ def recommend(movie):
     return recommended_movies, recommended_movies_posters
 
 
-movies_dict = pickle.load(open('movie_dict.pkl', 'rb'))
+movies_dict = pickle.load(open(MODELS_DIR / 'movie_dict.pkl', 'rb'))
 movies = pd.DataFrame(movies_dict)
-similarity = pickle.load(open('similarity.pkl', 'rb'))
+similarity = pickle.load(open(MODELS_DIR / 'similarity.pkl', 'rb'))
 
 st.title('Movie Recommender System')
 
