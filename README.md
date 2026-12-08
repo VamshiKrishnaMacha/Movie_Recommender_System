@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Browse project" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#original-project-documentation"><img alt="Read documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Movie_Recommender_System/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## From problem to solution
+
+<p align="center"><img src="assets/cinematic-storyboard.svg" width="100%" alt="Find the next film. — conceptual three-stage walkthrough"></p>
+
+### The problem
+
+A large movie catalog creates choice overload. A content-based recommender can narrow the options using a selected title as a starting point.
+
+### The solution
+
+The Streamlit application loads a precomputed similarity matrix, locates the selected movie, sorts candidates by score and returns five related titles. TMDB is used for poster enrichment.
+
+### Understand the implementation
+
+| Component | Technical explanation |
+|---|---|
+| **Input** | Movie metadata and serialized similarity artifacts. |
+| **Ranking** | Item-to-item similarity row and descending score order; the first item is excluded. |
+| **Output** | Five candidate titles and remote poster images. |
+| **Evaluation** | Precision@k, Recall@k, nDCG, diversity and cold-start handling are future evaluation work. |
+
+<p align="center"><a href="src/app.py"><img alt="App source" src="https://img.shields.io/badge/App%20source-0f766e?style=for-the-badge"></a> <a href="#project-navigation"><img alt="Source navigation" src="https://img.shields.io/badge/Source%20navigation-315ca8?style=for-the-badge"></a></p>
+
+*Poster cards and similarity scores in the visual are symbolic. Rotate the credential found in the historical code; use trusted pickle artifacts only.*
+
+---
+
 ## Engineering case study
 
 <p align="center"><img src="docs/engineering-blueprint.svg" width="100%" alt="Content-Based Recommendation: implementation blueprint and configuration"></p>
