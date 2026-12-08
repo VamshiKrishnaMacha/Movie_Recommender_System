@@ -6,6 +6,33 @@
 </p>
 <p align="center"><a href="#project-navigation"><img alt="Browse project" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#original-project-documentation"><img alt="Read documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Movie_Recommender_System/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## Engineering case study
+
+<p align="center"><img src="docs/engineering-blueprint.svg" width="100%" alt="Content-Based Recommendation: implementation blueprint and configuration"></p>
+
+An interactive content-based recommendation application using precomputed item-to-item similarity, ranked candidate retrieval and remote poster metadata enrichment.
+
+<p align="center"><a href="#implementation-evidence"><img src="https://img.shields.io/badge/IMPLEMENTATION-EVIDENCE-0F766E?style=for-the-badge" alt="Implementation evidence"></a> <a href="#validation-and-engineering-roadmap"><img src="https://img.shields.io/badge/VALIDATION-ROADMAP-2563EB?style=for-the-badge" alt="Validation roadmap"></a> <a href="https://github.com/VamshiKrishnaMacha/Movie_Recommender_System"><img src="https://img.shields.io/badge/EXPLORE-SOURCE-334155?style=for-the-badge&logo=github" alt="Source repository"></a></p>
+
+### Implementation evidence
+
+| Engineering component | Evidence in repository |
+|---|---|
+| **Candidate generation** | Select movie title and index into precomputed similarity row |
+| **Ranking** | Sort scores descending; discard first candidate; return five items |
+| **Application integration** | Streamlit selection and five-column layout; TMDB REST poster request |
+| **Artifacts** | movie_dict.pkl and similarity.pkl loaded from models/ |
+
+### Validation and engineering roadmap
+
+Training notebook and ranking evaluation are not included. The code contains a hardcoded API credential: rotate it and move configuration to environment variables. Use trusted pickle artifacts only. Recommended enhancements: Precision@k, Recall@k, NDCG@k, diversity, caching and robust HTTP error handling.
+
+### Technical competencies and search keywords
+
+Recommender Systems, Content-Based Filtering, Cosine Similarity, Item-to-Item Retrieval, Top-K Ranking, Information Retrieval, Feature Vectorization, Streamlit, REST API Integration, Python, pandas, Model Serialization.
+
+---
+
 ## Project navigation
 
 Content-based filtering · Cosine similarity · TMDB.
