@@ -1,3 +1,37 @@
+<p align="center"><img src="docs/portfolio-banner.svg" alt="Movie Recommender System — project workflow" width="100%"></p>
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-0f3452?style=for-the-badge">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-0f3452?style=for-the-badge">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit-learn-0f3452?style=for-the-badge">
+</p>
+<p align="center"><a href="#project-navigation"><img alt="Browse project" src="https://img.shields.io/badge/EXPLORE-PROJECT-0f766e?style=for-the-badge"></a> <a href="#original-project-documentation"><img alt="Read documentation" src="https://img.shields.io/badge/READ-DOCUMENTATION-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/Movie_Recommender_System/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
+
+## Project navigation
+
+Content-based filtering · Cosine similarity · TMDB.
+
+[requirements.txt](requirements.txt)
+
+```mermaid
+flowchart LR
+ A["Select movie"] --> B["Similarity lookup"] --> C["Top 5 + posters"]
+```
+
+<details open><summary><b>Repository map — selected files</b></summary>
+
+```text
+├── src/
+├── models/
+├── docs/
+├── config/
+└── requirements.txt
+```
+</details>
+
+**Keywords:** Python · Streamlit · scikit-learn · Select movie · Similarity lookup · Top 5 + posters
+
+## Original project documentation
+
 <div align="center">
 
 # 🎬 Movie Recommender System
@@ -128,7 +162,7 @@ Movie_Recommender_System/
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/Movie_Recommender_System.git
+git clone https://github.com/VamshiKrishnaMacha/Movie_Recommender_System.git
 cd Movie_Recommender_System
 
 # Create virtual environment
@@ -188,3 +222,4 @@ This project is licensed under the MIT License — see [`LICENSE`](LICENSE) for 
 Made with ❤️ and 🍿
 
 </div>
+
